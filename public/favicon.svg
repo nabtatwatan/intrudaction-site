@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="نبتة وطن">
+  <rect width="64" height="64" rx="12" fill="#0a3c2a"/>
+  <path d="M32 50V30" stroke="#d9ae36" stroke-width="4" stroke-linecap="round" fill="none"/>
+  <path d="M32 32c0-9-6-15-16-15 0 9 6 15 16 15Z" fill="#d9ae36"/>
+  <path d="M32 28c0-8 5-13 14-13 0 8-5 13-14 13Z" fill="#f9f7ef"/>
+</svg>
